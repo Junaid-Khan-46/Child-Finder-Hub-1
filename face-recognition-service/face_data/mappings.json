@@ -1,0 +1,68 @@
+{
+  "6849771992af74ce4f9b7536": {
+    "image_hash": "5bcb5382aea56ef07424426d8bdab299",
+    "image_file": "face_data\\6849771992af74ce4f9b7536.jpg",
+    "metadata": {
+      "child_name": "Anam  Fatima",
+      "age": "20",
+      "gender": "Female",
+      "lost_date": "2025-06-23"
+    },
+    "timestamp": "2025-06-11T17:31:21.870734"
+  },
+  "684a5fa38cabf35154805ca4": {
+    "image_hash": "5d6a9bdabc7360b020305d9b039c72a7",
+    "image_file": "face_data\\684a5fa38cabf35154805ca4.jpg",
+    "metadata": {
+      "child_name": "baber azam",
+      "age": "16",
+      "gender": "Male",
+      "lost_date": "2025-07-01"
+    },
+    "timestamp": "2025-06-12T10:03:31.269517"
+  },
+  "68520a310e42ef629d577417": {
+    "image_hash": "0398214a78a2a64228ff9f78e7cd9efd",
+    "image_file": "face_data\\68520a310e42ef629d577417.jpg",
+    "metadata": {
+      "child_name": "Rahan  Khan",
+      "age": "4",
+      "gender": "Male",
+      "lost_date": "2025-06-19"
+    },
+    "timestamp": "2025-06-18T05:37:05.260355"
+  },
+  "68520ae90e42ef629d57741c": {
+    "image_hash": "9ae49cdef214ea8528d700af70143f4b",
+    "image_file": "face_data\\68520ae90e42ef629d57741c.jpg",
+    "metadata": {
+      "child_name": "sarmad khan",
+      "age": "3",
+      "gender": "Male",
+      "lost_date": "2025-06-19"
+    },
+    "timestamp": "2025-06-18T05:40:10.261607"
+  },
+  "68520b6b0e42ef629d577422": {
+    "image_hash": "8b000c67d3802ed91e4d626a2728202e",
+    "image_file": "face_data\\68520b6b0e42ef629d577422.jpg",
+    "metadata": {
+      "child_name": "Junaid Khan",
+      "age": "12",
+      "gender": "Male",
+      "lost_date": "2025-06-03"
+    },
+    "timestamp": "2025-06-18T05:42:19.495985"
+  },
+  "68520c470e42ef629d577426": {
+    "image_hash": "bed50fac1fd91f63fa91415526093239",
+    "image_file": "face_data\\68520c470e42ef629d577426.jpg",
+    "metadata": {
+      "child_name": "waqas khan",
+      "age": "12",
+      "gender": "Male",
+      "lost_date": "2025-06-01"
+    },
+    "timestamp": "2025-06-18T05:45:59.477975"
+  }
+}
